@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  I build production systems for Kenyan organisations: sports federations, payments, civic tech. Then I make them secure and deploy them.
+  I design, build and secure production software end to end: AI agents, payment systems and cloud platforms that real organisations run on every day.
 </p>
 
 <p align="center">

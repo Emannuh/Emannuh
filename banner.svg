@@ -134,7 +134,7 @@
     </g>
 
     <!-- ===== text (left) ===== -->
-    <text class="mono fade d3" x="82" y="72" fill="#64748b" font-size="15" letter-spacing="3">HELLO, WORLD. I'M</text>
+    <text class="mono fade d3" x="82" y="72" fill="#64748b" font-size="15" letter-spacing="3">HELLO, I'M</text>
 
     <text class="sans name" x="78" y="140" font-size="66" font-weight="800" letter-spacing="1">Emmanuel Maingi</text>
 

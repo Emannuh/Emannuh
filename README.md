@@ -14,7 +14,7 @@
 
 ---
 
-### 🚀 Featured work
+### Featured work
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -39,7 +39,7 @@
 
 ---
 
-### 🛠️ Toolbox
+### Toolbox
 
 **Languages:** Python · Java · JavaScript · SQL · Bash<br/>
 **Backend:** Django · REST APIs · Microservices · AI agents<br/>
@@ -49,7 +49,7 @@
 
 ---
 
-### 🌱 Right now
+### Right now
 - Building agentic payment systems with safety gates (PesaGuard)
 - Going deeper on Kubernetes orchestration and AI-driven threat detection
 

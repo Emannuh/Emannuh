@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg?v=2" width="100%" alt="Emmanuel Maingi, Software, Cloud and Security Engineer, Nairobi, Kenya"/>
+  <img src="./banner.svg?v=3" width="100%" alt="Emmanuel Maingi, Software, Cloud and Security Engineer, Nairobi, Kenya"/>
 </p>
 
 <p align="center">

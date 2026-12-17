@@ -139,10 +139,10 @@
     <g class="fade d1">
       <text class="mono" x="82" y="204" font-size="26" fill="#34d399">❯</text>
       <g class="mono" font-size="26" fill="#e2e8f0">
-        <text x="112" y="204" clip-path="url(#c1)">Software Engineer</text>
-        <text x="112" y="204" clip-path="url(#c2)">Cloud &amp; DevOps Engineer</text>
-        <text x="112" y="204" clip-path="url(#c3)">Network Security Engineer</text>
-        <text x="112" y="204" clip-path="url(#c4)">AI Agents · Fintech Builder</text>
+        <text x="112" y="204" clip-path="url(#c1)" textLength="265" lengthAdjust="spacing">Software Engineer</text>
+        <text x="112" y="204" clip-path="url(#c2)" textLength="359" lengthAdjust="spacing">Cloud &amp; DevOps Engineer</text>
+        <text x="112" y="204" clip-path="url(#c3)" textLength="390" lengthAdjust="spacing">Network Security Engineer</text>
+        <text x="112" y="204" clip-path="url(#c4)" textLength="421" lengthAdjust="spacing">AI Agents · Fintech Builder</text>
       </g>
       <g class="cursor" fill="#22d3ee">
         <rect x="114" y="182" width="3" height="28">
